@@ -1,0 +1,56 @@
+/* set font */
+@import url('https://fonts.googleapis.com/css2?family=Kablammo&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Kablammo", system-ui;
+}
+
+body {
+    background: linear-gradient(135deg, #d491fb 0%, #764ba2 100%,#c2a5df 50%);
+    min-height: 100vh;
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#nav-bar {
+    height: 80px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px 0px 100px ;
+}
+
+#nav-bar .logo {
+    font-size: 2rem;
+    color: #ece57e;
+    font-weight: 700;
+}
+
+.nav-bar-link {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+#nav-bar .nav-bar-link li a {
+    color: rgb(221, 149, 185);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    padding: 8px 10px;
+    transition: all 0.3s ease;
+}
+
+#nav-bar .nav-bar-link li a:hover,
+#nav-bar .nav-bar-link li a.active
+{
+    background: #e0ce7e;
+    color: #000;
+} 
